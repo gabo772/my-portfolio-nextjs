@@ -15,7 +15,7 @@ export default function Contact() {
       <div className="relative grid gap-8 md:grid-cols-[1.2fr_0.8fr] md:items-center">
         <div>
           <p className="mb-2 font-mono text-xs tracking-wider text-slate-500">
-            SYS.05 // CONTACT
+            // CONTACT
           </p>
           <h2
             id="contact-title"

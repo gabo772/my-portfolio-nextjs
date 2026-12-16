@@ -42,7 +42,7 @@ export default function Projects() {
     >
       <div className="mb-5">
         <p className="mb-1 font-mono text-xs tracking-wider text-slate-500">
-          SYS.01 // PROJECTS
+          // PROJECTS
         </p>
         <h2
           id="projects-title"

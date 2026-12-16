@@ -29,7 +29,7 @@ export default function Education() {
     >
       <div className="mb-5">
         <p className="mb-1 font-mono text-xs tracking-wider text-slate-500">
-          SYS.03 // CREDENTIALS
+          // CREDENTIALS
         </p>
         <h2
           id="education-title"

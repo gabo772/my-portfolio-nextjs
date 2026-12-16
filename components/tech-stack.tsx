@@ -42,7 +42,7 @@ export default function TechStack() {
     >
       <div className="mb-5">
         <p className="mb-1 font-mono text-xs tracking-wider text-slate-500">
-          SYS.TECH // TOOLCHAIN
+          // TOOLCHAIN
         </p>
         <h2
           id="tech-stack-title"

@@ -11,11 +11,11 @@ export default function Hero() {
 
       <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14">
         <div>
-          <div className="mb-6 flex flex-wrap items-center gap-3">
-            <span className="font-mono text-xs tracking-wider text-slate-500">
-              SYS.00 // PORTFOLIO
+          <div className="mb-6 flex flex-wrap items-center gap-3 font-mono text-xs">
+            <span className="tracking-wider text-slate-500">
+              // PORTFOLIO
             </span>
-            <span className="rounded-full border border-sky-200/80 bg-sky-100/70 px-3 py-1 font-mono text-xs text-sky-800">
+            <span className="rounded-full border border-sky-200/80 bg-sky-100/70 px-3 py-1  text-sky-800">
               5+ AÑOS DE EXPERIENCIA
             </span>
           </div>

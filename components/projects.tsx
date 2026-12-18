@@ -6,6 +6,7 @@ const projects = [
     description:
       "API RESTful diseñada para el préstamo y administración de catálogo literario. Implementa arquitectura limpia, autorización moderna con OAuth 2.1 y enfoque en desarrollo seguro.",
     technologies: ["Java", "Spring Boot", "OAuth 2.1", "SQL", "AWS EC2"],
+    repository: "https://github.com/gabo772/library-management-system"
   },
   {
     code: "SYS.02 // WEB PORTFOLIO",
@@ -14,6 +15,7 @@ const projects = [
     description:
       "Portfolio construido con Next.js y TypeScript. Incluye una interfaz responsiva con componentes reutilizables, estilizada con Tailwind CSS y validada con ESLint.",
     technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS", "ESLint"],
+    repository: "https://github.com/gabo772/nextjs-portfolio"
   },
   {
     code: "SYS.03 // QA AUTOMATION",
@@ -22,6 +24,7 @@ const projects = [
     description:
       "Estructura base para proyectos de automatización web con Java, Selenium, Cucumber y TestNG. Combina escenarios BDD con ejecución y organización de pruebas.",
     technologies: ["Java", "Selenium", "Cucumber", "TestNG"],
+    repository: "https://github.com/gabo772/SeleniumTestAuto"
   },
   {
     code: "SYS.04 // QA AUTOMATION",
@@ -30,6 +33,7 @@ const projects = [
     description:
       "Scaffold para pruebas automatizadas de navegador con Playwright y TypeScript, con una base tipada para organizar y mantener pruebas end-to-end.",
     technologies: ["Playwright", "TypeScript", "E2E Testing"],
+    repository: "https://github.com/gabo772/playwright-cucumber-example"
   },
 ];
 
@@ -87,11 +91,29 @@ export default function Projects() {
               ))}
             </div>
 
-            <div className="border-t border-slate-200/60 pt-4">
-              <span className="font-mono text-xs font-semibold text-slate-400">
-                [ REPOSITORIO PENDIENTE DE VINCULAR ]
+            <a
+              href={project.repository}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Ver el repositorio de ${project.title} en GitHub`}
+              className="group/repository flex items-center justify-between gap-4 border-t border-slate-200/60 pt-4 text-sky-700"
+            >
+              <span className="min-w-0">
+                <span className="block font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                  GitHub Repository
+                </span>
+                <span className="block truncate font-mono text-xs font-semibold text-slate-600 transition-colors group-hover/repository:text-sky-700">
+                  {project.repository.replace("https://github.com/gabo772/", "")}
+                </span>
               </span>
-            </div>
+
+              <span className="flex shrink-0 items-center gap-1.5 rounded-full border border-sky-200/80 bg-sky-50/80 px-3 py-1.5 text-xs font-semibold transition-all duration-200 group-hover/repository:border-sky-300 group-hover/repository:bg-sky-100 group-hover/repository:shadow-sm">
+                Ver repo
+                <span aria-hidden="true" className="transition-transform group-hover/repository:-translate-y-0.5 group-hover/repository:translate-x-0.5">
+                  ↗
+                </span>
+              </span>
+            </a>
           </article>
         ))}
       </div>

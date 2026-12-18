@@ -2,11 +2,11 @@ const projects = [
   {
     code: "SYS.01 // BACKEND API",
     category: "En Desarrollo",
-    title: "Sistema de Gestión de Biblioteca",
+    title: "Book Rental API",
     description:
       "API RESTful diseñada para el préstamo y administración de catálogo literario. Implementa arquitectura limpia, autorización moderna con OAuth 2.1 y enfoque en desarrollo seguro.",
     technologies: ["Java", "Spring Boot", "OAuth 2.1", "SQL", "AWS EC2"],
-    repository: "https://github.com/gabo772/library-management-system"
+    repository: "https://github.com/gabo772/book-rental-api"
   },
   {
     code: "SYS.02 // WEB PORTFOLIO",
@@ -15,7 +15,7 @@ const projects = [
     description:
       "Portfolio construido con Next.js y TypeScript. Incluye una interfaz responsiva con componentes reutilizables, estilizada con Tailwind CSS y validada con ESLint.",
     technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS", "ESLint"],
-    repository: "https://github.com/gabo772/nextjs-portfolio"
+    repository: "https://github.com/gabo772/my-portfolio-nextjs"
   },
   {
     code: "SYS.03 // QA AUTOMATION",

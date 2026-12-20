@@ -11,14 +11,7 @@ export default function Hero() {
 
       <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14">
         <div>
-          <div className="mb-6 flex flex-wrap items-center gap-3 font-mono text-xs">
-            <span className="tracking-wider text-slate-500">
-              // PORTFOLIO
-            </span>
-            <span className="rounded-full border border-sky-200/80 bg-sky-100/70 px-3 py-1  text-sky-800">
-              5+ AÑOS DE EXPERIENCIA
-            </span>
-          </div>
+          
 
           <h1
             id="hero-title"
@@ -41,17 +34,17 @@ export default function Hero() {
             de alta calidad.
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:flex-wrap sm:justify-start">
             <a
               href="#proyectos"
-              className="inline-flex items-center justify-center rounded-full border border-sky-600 bg-sky-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-sky-200/70 transition-all duration-200 hover:-translate-y-0.5 hover:bg-sky-700 hover:shadow-sky-300/80"
+              className="inline-flex w-[80%] items-center justify-center rounded-full border border-sky-600 bg-sky-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-sky-200/70 transition-all duration-200 hover:-translate-y-0.5 hover:bg-sky-700 hover:shadow-sky-300/80 sm:w-auto"
             >
               Ver Proyectos <span aria-hidden="true" className="ml-2">↓</span>
             </a>
             <a
               href="/cv_gabrielramirezl.pdf"
               download
-              className="inline-flex items-center justify-center rounded-full border border-slate-200 bg-white/75 px-5 py-3 text-sm font-semibold text-slate-700 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-300 hover:bg-sky-50 hover:text-sky-700"
+              className="inline-flex w-[80%] items-center justify-center rounded-full border border-slate-200 bg-white/75 px-5 py-3 text-sm font-semibold text-slate-700 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-300 hover:bg-sky-50 hover:text-sky-700 sm:w-auto"
             >
               Descargar CV <span aria-hidden="true" className="ml-2">↓</span>
             </a>
@@ -59,7 +52,7 @@ export default function Hero() {
 
           <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-slate-200/70 pt-5 text-sm font-medium">
             <span className="font-mono text-xs tracking-wider text-slate-400">
-              CONTACTO
+              REDES
             </span>
             <a
               href="https://www.linkedin.com/in/gramirezlemus/"
@@ -92,7 +85,7 @@ export default function Hero() {
         >
           <div className="mb-6 flex items-center justify-between border-b border-slate-200/70 pb-4">
             <span className="font-mono text-xs tracking-wider text-slate-500">
-              DEV × QA // DELIVERY
+              DEV × QA
             </span>
             <span className="flex items-center gap-2 font-mono text-[10px] text-emerald-700">
               <span className="h-2 w-2 rounded-full bg-emerald-400" />
@@ -128,16 +121,7 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="mt-5 flex flex-wrap gap-2">
-            {["Banca", "Retail", "Microservicios"].map((area) => (
-              <span
-                key={area}
-                className="rounded-full border border-slate-200/80 bg-white/80 px-3 py-1 font-mono text-[10px] text-slate-500"
-              >
-                {area}
-              </span>
-            ))}
-          </div>
+          
         </aside>
       </div>
     </section>

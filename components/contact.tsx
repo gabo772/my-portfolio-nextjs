@@ -14,9 +14,7 @@ export default function Contact() {
 
       <div className="relative grid gap-8 md:grid-cols-[1.2fr_0.8fr] md:items-center">
         <div>
-          <p className="mb-2 font-mono text-xs tracking-wider text-slate-500">
-            // CONTACT
-          </p>
+          
           <h2
             id="contact-title"
             className="text-3xl font-semibold tracking-tight text-slate-800"
@@ -48,14 +46,16 @@ export default function Contact() {
           >
             {email}
           </a>
-          <div className="mt-5 flex flex-wrap items-start gap-3">
+          <div className="mt-5 flex flex-col sm:flex-row sm:flex-wrap items-center justify-start gap-3">
             <a
               href={`mailto:${email}`}
-              className="inline-flex items-center justify-center rounded-full border border-sky-600 bg-sky-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-sky-200/70 transition-all duration-200 hover:-translate-y-0.5 hover:bg-sky-700"
+              className="inline-flex w-[80%] items-center justify-center rounded-full border border-sky-600 bg-sky-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-sky-200/70 transition-all duration-200 hover:-translate-y-0.5 hover:bg-sky-700"
             >
               Escribirme
             </a>
-            <CopyEmailButton email={email} />
+            <div className="inline-flex w-[80%] items-center justify-center sm:w-auto">
+              <CopyEmailButton email={email} />
+            </div>
           </div>
         </div>
       </div>

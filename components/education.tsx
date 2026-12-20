@@ -28,9 +28,7 @@ export default function Education() {
       className="scroll-mt-8"
     >
       <div className="mb-5">
-        <p className="mb-1 font-mono text-xs tracking-wider text-slate-500">
-          // CREDENTIALS
-        </p>
+        
         <h2
           id="education-title"
           className="text-2xl font-semibold text-slate-800"

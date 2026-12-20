@@ -41,9 +41,7 @@ export default function TechStack() {
       className="scroll-mt-8"
     >
       <div className="mb-5">
-        <p className="mb-1 font-mono text-xs tracking-wider text-slate-500">
-          // TOOLCHAIN
-        </p>
+        
         <h2
           id="tech-stack-title"
           className="text-2xl font-semibold text-slate-800"

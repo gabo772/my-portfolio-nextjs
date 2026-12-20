@@ -4,8 +4,8 @@ const projects = [
     category: "En Desarrollo",
     title: "Book Rental API",
     description:
-      "API RESTful diseñada para el préstamo y administración de catálogo literario. Implementa arquitectura limpia, autorización moderna con OAuth 2.1 y enfoque en desarrollo seguro.",
-    technologies: ["Java", "Spring Boot", "OAuth 2.1", "SQL", "AWS EC2"],
+      "API RESTful diseñada para el préstamo y administración de catálogo literario. Implementa autorización moderna con OAuth 2.1 y enfoque en desarrollo seguro.",
+    technologies: ["Java", "Spring Boot", "OAuth 2.1", "PostgreSQL", "AWS EC2"],
     repository: "https://github.com/gabo772/book-rental-api"
   },
   {
@@ -31,8 +31,8 @@ const projects = [
     category: "Playwright · TypeScript",
     title: "Scaffold de Automatización con Playwright",
     description:
-      "Scaffold para pruebas automatizadas de navegador con Playwright y TypeScript, con una base tipada para organizar y mantener pruebas end-to-end.",
-    technologies: ["Playwright", "TypeScript", "E2E Testing"],
+      "Scaffold para pruebas automatizadas de navegador con Playwright y TypeScript, orquestando el flujo de ejecución utilizando Cucumber y aplicando prácticas de tipado estricto.",
+    technologies: ["Playwright", "TypeScript","Cucumber", "E2E Testing"],
     repository: "https://github.com/gabo772/playwright-cucumber-example"
   },
 ];
@@ -45,9 +45,7 @@ export default function Projects() {
       className="scroll-mt-8"
     >
       <div className="mb-5">
-        <p className="mb-1 font-mono text-xs tracking-wider text-slate-500">
-          // PROJECTS
-        </p>
+        
         <h2
           id="projects-title"
           className="text-2xl font-semibold text-slate-800"

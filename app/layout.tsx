@@ -3,9 +3,9 @@ import "./globals.css";
 import Head from "next/head";
 
 export const metadata : Metadata = {
-  title: "Gabriel Ignacio Ramírez Lemus - Portfolio",
+  title: "Gabriel Ramírez | Desarrollador Web & QA Automation",
   description:
-    "Portfolio de Gabriel Ignacio Ramírez Lemus, desarrollador de software y QA Automation Engineer con experiencia en desarrollo frontend/backend y automatización de pruebas.",
+    "Portfolio de desarrollo de software y QA Automation Engineer.",
   icons: {
     icon: '/icon.png', // Ruta relativa a public/
     shortcut: '/icon.png',
@@ -18,7 +18,11 @@ export const metadata : Metadata = {
     "Desarrollo frontend",
     "Desarrollo backend",
     "Automatización de pruebas"
-  ]
+  ],
+  robots:{
+    index: true,
+    follow: true,
+  }
 };
 /*import { Geist, Geist_Mono } from "next/font/google";
 

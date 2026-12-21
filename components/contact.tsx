@@ -46,14 +46,14 @@ export default function Contact() {
           >
             {email}
           </a>
-          <div className="mt-5 flex flex-col sm:flex-row sm:flex-wrap items-center justify-start gap-3">
+          <div className="mt-5 flex flex-col  sm:flex-wrap items-center justify-start gap-3">
             <a
               href={`mailto:${email}`}
-              className="inline-flex w-[80%] items-center justify-center rounded-full border border-sky-600 bg-sky-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-sky-200/70 transition-all duration-200 hover:-translate-y-0.5 hover:bg-sky-700"
+              className="inline-flex w-[80%] lg:w-[50%]   items-center justify-center rounded-full border border-sky-600 bg-sky-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-sky-200/70 transition-all duration-200 hover:-translate-y-0.5 hover:bg-sky-700"
             >
               Escribirme
             </a>
-            <div className="inline-flex w-[80%] items-center justify-center sm:w-auto">
+            <div className="inline-flex lg:w-[50%] w-[80%] items-center justify-center sm:w-auto">
               <CopyEmailButton email={email} />
             </div>
           </div>

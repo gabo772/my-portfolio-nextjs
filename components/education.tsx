@@ -17,6 +17,11 @@ const qualifications = [
     type: "Certificación",
     title: "Inglés B2",
     institution: "Upper Intermediate",
+    detail:(<a href="https://cert.efset.org/m5nvWX" target="_blank" rel="noopener noreferrer" className="block truncate font-mono text-xs font-semibold text-slate-600 transition-colors group-hover/repository:text-sky-700">
+      Ver certificado
+    </a>)
+    
+    
   },
 ];
 

@@ -13,7 +13,6 @@ export default function Home() {
       <Education />
       <TechStack />
       <Projects />
-      {/* <Experience /> */}
       <Contact />
     </div>
   );
